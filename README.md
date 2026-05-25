@@ -88,15 +88,6 @@ I am especially interested in systems where AI assistance must make decisions un
 
 ---
 
-## GitHub Snapshot
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chandanacharithap&show_icons=true&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandanacharithap&layout=compact&hide_border=true" height="165" />
-</p>
-
----
-
 ## Connect
 
 - Email: **charitha@umd.edu**
